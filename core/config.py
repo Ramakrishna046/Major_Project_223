@@ -10,11 +10,9 @@ REPORT_DIR = BASE_DIR / "reports"
 
 # Trained model paths
 DETECTION_MODEL = MODEL_DIR / "Finetuned_Best.pt"
-CLASSIFICATION_MODEL = MODEL_DIR / "efficientnet_b0_12class_finetuned.pth"
-
-# Supporting configuration files
-CLASS_NAMES_FILE = MODEL_DIR / "class_names.json"
-RECYCLABILITY_FILE = MODEL_DIR / "recyclability_mapping.json"
+CLASSIFICATION_MODEL = MODEL_DIR / "ecosort_best.pt"
+CLASS_NAMES_FILE = MODEL_DIR / "ecosort_class_names.json"
+RECYCLABILITY_FILE = MODEL_DIR / "ecosort_recyclability_mapping.json"
 
 # Create output directories if missing
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

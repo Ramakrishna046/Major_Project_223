@@ -13,11 +13,12 @@ def generate_reports(results, output_dir=None):
     csv_path = report_dir / "waste_detection_report.csv"
 
     csv_columns = [
-        "object_id",
-        "category",
-        "confidence",
-        "recyclability",
-        "detection_confidence",
+    "object_id",
+    "category",
+    "confidence",
+    "recyclability",
+    "detection_confidence",
+    "classification_samples",
     ]
 
     with open(csv_path, "w", newline="", encoding="utf-8-sig") as file:

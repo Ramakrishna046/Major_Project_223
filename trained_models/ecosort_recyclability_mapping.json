@@ -1,0 +1,12 @@
+﻿{
+    "battery": "Recyclable",
+    "biological": "Compostable",
+    "cardboard": "Recyclable",
+    "clothes": "Reusable",
+    "glass": "Recyclable",
+    "metal": "Recyclable",
+    "paper": "Recyclable",
+    "plastic": "Recyclable",
+    "shoes": "Reusable",
+    "trash": "Non-Recyclable"
+}
