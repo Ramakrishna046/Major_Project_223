@@ -9,7 +9,7 @@ OUTPUT_DIR = BASE_DIR / "outputs"
 REPORT_DIR = BASE_DIR / "reports"
 
 # Trained model paths
-DETECTION_MODEL = MODEL_DIR / "YOLO26s_pLitterStreet" / "best.pt"
+DETECTION_MODEL = MODEL_DIR / "Finetuned_Best.pt"
 CLASSIFICATION_MODEL = MODEL_DIR / "efficientnet_b0_12class_finetuned.pth"
 
 # Supporting configuration files
